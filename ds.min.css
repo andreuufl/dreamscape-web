@@ -17,3 +17,26 @@ html.sc .sc-in h2 em,html.sc h2.sc-in em{background-position:0 0}
 html.sc .sc-rail>*{transition:transform .25s var(--sc-ease),opacity .25s;transform:scale(var(--sc-f,1));opacity:calc(.6 + (var(--sc-f,1) - .92) * 5)}
 @media (min-width:900px){html.sc .sc-rail>*{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.sc-bar{display:none}html.sc [data-sc],html.sc .bx[data-sc]{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}html.sc .hero picture,html.sc .hero>img,html.sc .hero-in,html.sc .bx img,html.sc .bx video,html.sc .sc-rail>*{transform:none!important;opacity:1!important}html.sc [data-sc] h2 em,html.sc h2[data-sc] em{background-position:0 0;transition:none}}
+
+/* ===== scroll-craft v2 · Dreamscape (dic 2026): entrada del hero, manifiesto palabra a palabra, proyectos fijados y microinteracciones ===== */
+.sc-pre .hero-in>*{opacity:0;transform:translate3d(0,22px,0);animation:scfb 0s 1.8s forwards}
+@keyframes scfb{to{opacity:1;transform:none}}
+.sc-pre.sc-entra .hero-in>*{animation:none;opacity:1;transform:none;transition:opacity .9s var(--sc-ease),transform .9s var(--sc-ease);transition-delay:calc(80ms + var(--e,0) * 110ms)}
+.mf27{padding:clamp(80px,12vw,170px) 0}
+.mf27 .s-in{max-width:var(--wrap,1240px);margin:0 auto;padding:0 var(--gut,24px)}
+.mf27 .mf-t{font-size:clamp(28px,4.4vw,64px);line-height:1.12;letter-spacing:-.025em;font-weight:600;max-width:22ch;margin:0}
+.mf27 .mf-t em{font-family:var(--f-serif,Georgia,serif);font-style:italic;font-weight:400;color:#c9a66b}
+html.sc2 .mf27 .w{opacity:.16;transition:opacity .35s var(--sc-ease)}
+html.sc2 .mf27 .w.on{opacity:1}
+html.sc2 #proyectos.sc-pin>.s-in{position:sticky;top:calc(var(--hdr,64px) + 16px)}
+html.sc2 #proyectos.sc-pin .reel27{scroll-snap-type:none;scroll-behavior:auto}
+html.sc2 .phero-fig img{will-change:transform;transform:scale(calc(1.08 - var(--sc-ph,0) * .08)) translate3d(0,calc(var(--sc-ph,0) * 4%),0)}
+@media (hover:hover) and (pointer:fine){
+  html.sc2 .reel27>a,html.sc2 .aud27 a,html.sc2 .sim27,html.sc2 .chips27 a{transition:transform .35s var(--sc-ease),box-shadow .35s var(--sc-ease),border-color .35s}
+  html.sc2 .reel27>a:hover,html.sc2 .aud27 a:hover,html.sc2 .sim27:hover,html.sc2 .chips27 a:hover{transform:translateY(-2px)}
+  html.sc2 .reel27>a img{transition:transform .7s var(--sc-ease)}
+  html.sc2 .reel27>a:hover img{transform:scale(1.03)}
+}
+html.sc2 .btn{transition:transform .16s var(--sc-ease),background-color .25s,color .25s,border-color .25s}
+html.sc2 .btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.sc-pre .hero-in>*{opacity:1;transform:none;animation:none}html.sc2 .mf27 .w{opacity:1}html.sc2 .phero-fig img{transform:none}html.sc2 .btn:active,html.sc2 .reel27>a:hover,html.sc2 .aud27 a:hover{transform:none}}
