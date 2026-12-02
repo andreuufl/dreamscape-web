@@ -40,3 +40,14 @@ html.sc2 .phero-fig img{will-change:transform;transform:scale(calc(1.08 - var(--
 html.sc2 .btn{transition:transform .16s var(--sc-ease),background-color .25s,color .25s,border-color .25s}
 html.sc2 .btn:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.sc-pre .hero-in>*{opacity:1;transform:none;animation:none}html.sc2 .mf27 .w{opacity:1}html.sc2 .phero-fig img{transform:none}html.sc2 .btn:active,html.sc2 .reel27>a:hover,html.sc2 .aud27 a:hover{transform:none}}
+
+/* v20261203 · Pie accesible en móvil y asistente IA por WhatsApp */
+.ftr-vis .mcta{transform:translateY(170%)!important;pointer-events:none}
+.ftr-vis .float{opacity:0;pointer-events:none;transform:translateY(12px)}
+@media (max-width:900px){.ftr{padding-bottom:calc(110px + env(safe-area-inset-bottom))!important}}
+.fab--ia{width:auto!important;height:52px;padding:0 18px 0 14px;border-radius:99px!important;display:inline-flex!important;align-items:center;gap:9px;text-decoration:none;font:600 14px/1 inherit;letter-spacing:.01em;color:#fff!important;background:linear-gradient(135deg,#1fae5b,#128c4a)!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:0 12px 30px -8px rgba(18,140,74,.55)}
+.fab--ia svg{width:22px!important;height:22px!important;fill:#fff}
+.fab--ia .ia-tag{font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:3px 6px;border-radius:99px;background:rgba(255,255,255,.22)}
+.fab--ia:hover{transform:translateY(-2px);color:#fff!important}
+@media (max-width:420px){.fab--ia .ia-txt{display:none}.fab--ia{padding:0 14px}}
+@media (prefers-reduced-motion:reduce){.fab--ia:hover{transform:none}}
