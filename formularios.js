@@ -22,7 +22,7 @@
     if (!form) return;
     var chips = form.querySelector('fieldset.chips');
     var fecha = form.querySelector('#fecha');
-    if (!chips || !fecha) return;
+    if (!chips || !fecha || form.querySelector('.wz-step')) return;
     var fechaField = fecha.closest('.field');
     var first = form.querySelector('.row');
     var s1 = [chips, fechaField];
