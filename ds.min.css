@@ -51,3 +51,7 @@ html.sc2 .btn:active{transform:scale(.97)}
 .fab--ia:hover{transform:translateY(-2px);color:#fff!important}
 @media (max-width:420px){.fab--ia .ia-txt{display:none}.fab--ia{padding:0 14px}}
 @media (prefers-reduced-motion:reduce){.fab--ia:hover{transform:none}}
+
+/* v20261204 · Zonas táctiles cómodas en móvil y botón del asistente que no tapa la portada */
+@media (pointer:coarse){.crumbs a{display:inline-block;padding:12px 6px;margin:-12px -6px}.logo{min-height:44px;justify-content:center}input[type=checkbox]:not(.hidden){width:22px;height:22px;flex:none}label a{display:inline-block;padding:8px 0;margin:-8px 0}}
+@media (max-width:760px){.fab--ia{transition:opacity .35s ease,transform .35s ease}html.al-inicio .fab--ia{opacity:0;transform:translateY(16px);pointer-events:none}}
