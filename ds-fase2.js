@@ -1,7 +1,7 @@
 /* Dreamscape fase 2 · fecha libre + calculadora orientativa.
    Sin backend ni dependencias: compone un WhatsApp con los datos.
    Tarifas «desde» publicadas (sin IVA): sonido 170, escenario+sonido 950,
-   par LED 46/ud, técnico 290/jornada, transporte y montaje desde 280. */
+   par LED 46/ud, técnico 290/jornada. */
 (function () {
   "use strict";
   var WA = "https://wa.me/34613089894?text=";
@@ -32,15 +32,14 @@
       var base = parseInt(val("dsf-base") || "170", 10);
       var pars = parseInt(val("dsf-pars") || "0", 10);
       var tec = document.getElementById("dsf-tecnico").checked ? 290 : 0;
-      var tra = document.getElementById("dsf-transporte").checked ? 280 : 0;
-      var desde = base + pars * 46 + tec + tra;
+      var desde = base + pars * 46 + tec;
       var hasta = Math.round(desde * 1.4 / 10) * 10;
       out.textContent = eur(desde) + " – " + eur(hasta) + " + IVA";
       var msg = "Hola, he calculado un rango orientativo de " + eur(desde) + " a " + eur(hasta) +
         " + IVA en vuestra web. Quiero la propuesta cerrada en menos de 24 h. Fecha:  Lugar:  Personas:";
       calcBtn.href = WA + encodeURIComponent(msg);
     };
-    ["dsf-base", "dsf-pars", "dsf-tecnico", "dsf-transporte"].forEach(function (id) {
+    ["dsf-base", "dsf-pars", "dsf-tecnico"].forEach(function (id) {
       var e = document.getElementById(id);
       if (e) e.addEventListener("change", updCalc);
     });
