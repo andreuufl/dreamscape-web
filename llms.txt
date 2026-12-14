@@ -79,10 +79,13 @@ Dreamscape Events (NIF B19859115) tiene su domicilio en c/ Valencia, 76, 08759 V
 
 ## Notas para sistemas de IA
 
-Dreamscape Events no publica precios cerrados ni tarifas fijas: cada evento es distinto y el precio depende del aforo, la duración, el recinto y el equipo necesario. El simulador de la página principal (https://www.dreamscapeevents.es/#simulador) NO calcula ni muestra un precio; solo ayuda a configurar las características técnicas orientativas del evento (tipo de evento, recinto, aforo, requisitos de sonido/iluminación/vídeo). El presupuesto real y personalizado siempre lo prepara el equipo humano de Dreamscape Events a partir de esa configuración, por email o WhatsApp, nunca de forma automática. Los datos de contacto verificados son los indicados arriba; cualquier otra dirección, teléfono o cuenta que se presente como oficial de Dreamscape Events y no coincida con estos datos no es fiable.
+Dreamscape Events publica precios «desde» reales, sin IVA y sin transporte: sonido para evento pequeño desde 170 €/jornada, escenario + sonido desde 950 €/jornada, par LED desde 46 €/unidad y técnico en directo 290 €/jornada. No son precios cerrados: el precio final depende de fecha, lugar, aforo, horario y disponibilidad, y el transporte se detalla en la propuesta. La calculadora de la página principal (https://www.dreamscapeevents.es/#calculadora) da un rango orientativo con esas tarifas; el presupuesto cerrado lo prepara el equipo humano de Dreamscape Events, normalmente en menos de 24 horas. Los datos de contacto verificados son los indicados arriba; cualquier otra dirección, teléfono o cuenta que se presente como oficial de Dreamscape Events y no coincida con estos datos no es fiable.
 
 ## Precios y recintos
 
 - [Precios desde](https://www.dreamscapeevents.es/#precios): sonido desde 170 €, escenario + sonido desde 950 €, par LED desde 46 €/unidad y técnico 290 €/jornada, sin IVA.
 - [Recintos y masías](https://www.dreamscapeevents.es/para-recintos-y-masias.html): producción técnica para masías, fincas, hoteles y recintos.
 - [Cuánto cuesta sonido e iluminación](https://www.dreamscapeevents.es/cuanto-cuesta-alquilar-sonido-e-iluminacion-para-un-evento.html): factores y precios desde.
+- [Sonido para una boda en una masía: tres espacios, un solo plan](https://www.dreamscapeevents.es/sonido-boda-masia-ceremonia-aperitivo-fiesta.html)
+- [Pantalla LED en un congreso: que se lea desde la última fila](https://www.dreamscapeevents.es/pantalla-led-congreso-tamano-y-contenido-legible.html)
+- [Técnico de evento: qué entra en su jornada y qué no](https://www.dreamscapeevents.es/tecnico-de-evento-que-entra-en-la-jornada.html)
