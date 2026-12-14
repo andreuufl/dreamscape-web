@@ -1,0 +1,97 @@
+/* Dreamscape Events · capa rediseño pro «wow» · 2026-12-14
+   Solo presentación: no toca SEO, formularios ni estructura.
+   Respeta prefers-reduced-motion y móvil. */
+:root{--dsx-gold:#c9a227;--dsx-gold2:#f3d27a;--dsx-ink:#0b1220;--dsx-card:#101a2e}
+html{scroll-behavior:smooth}
+body::before{content:"";position:fixed;inset:0 auto auto 0;height:3px;width:100%;z-index:9999;
+ background:linear-gradient(90deg,var(--dsx-gold),var(--dsx-gold2));transform-origin:0 50%;
+ transform:scaleX(var(--dsx-progress,0));pointer-events:none}
+::selection{background:var(--dsx-gold);color:#111}
+
+/* Cabecera cristal al hacer scroll */
+.hdr{transition:background .35s ease,backdrop-filter .35s ease,box-shadow .35s ease}
+body.dsx-scrolled .hdr{background:rgba(5,8,15,.72);backdrop-filter:blur(14px) saturate(1.3);
+ -webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+
+/* Hero escenario */
+main>section.band:first-of-type{min-height:100svh}
+main>section.band:first-of-type h1{font-size:clamp(44px,8.5vw,104px);line-height:.98;letter-spacing:-.01em;
+ background:linear-gradient(92deg,#fff 30%,var(--dsx-gold2) 78%,var(--dsx-gold));
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#fff;
+ text-shadow:none;filter:drop-shadow(0 6px 30px rgba(0,0,0,.45))}
+main>section.band:first-of-type .lead{font-size:clamp(17px,2.2vw,22px);max-width:38em}
+.band-media img,.band-media video{transform:translateY(var(--dsx-py,0)) scale(1.09);will-change:transform}
+main>section.band:first-of-type .band-media img{animation:dsx-kenburns 24s ease-in-out infinite alternate}
+@keyframes dsx-kenburns{from{scale:1}to{scale:1.07}}
+.dsx-hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.dsx-hero-cta a{min-height:54px;display:inline-flex;align-items:center;padding:14px 26px;border-radius:999px;
+ font-weight:700;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+.dsx-hero-cta a:first-child{background:linear-gradient(135deg,var(--dsx-gold2),var(--dsx-gold));color:#141005;
+ box-shadow:0 14px 38px rgba(201,162,39,.38)}
+.dsx-hero-cta a:last-child{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);
+ backdrop-filter:blur(8px)}
+.dsx-hero-cta a:hover{transform:translateY(-3px)}
+.dsx-micro{font-size:14px;opacity:.82;margin-top:12px}
+
+/* Scroll reveal (solo oculta lo que JS marca bajo el pliegue) */
+.dsx-reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.dsx-reveal.dsx-in{opacity:1;transform:none}
+
+/* Microanimaciones existentes */
+.btn,.arrow-link{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.door{overflow:hidden}
+.door img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.door:hover img{transform:scale(1.07)}
+.steps li,.door{border-radius:20px}
+
+/* Secciones nuevas premium */
+.dsx{padding:clamp(56px,9vw,110px) 0;background:radial-gradient(900px 480px at 85% -10%,rgba(201,162,39,.20),transparent 60%),
+ linear-gradient(180deg,#070d18,#0b1220);color:#f4f1e8}
+.dsx .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.dsx-tag{display:inline-block;border:1px solid rgba(243,210,122,.5);color:var(--dsx-gold2);border-radius:999px;
+ padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.dsx h2{font-size:clamp(30px,5vw,56px);line-height:1.04;margin:14px 0 10px;color:#fff}
+.dsx p{line-height:1.6;color:#cfd6e4;max-width:62em}
+.dsx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.dsx-card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03));
+ border:1px solid rgba(243,210,122,.22);border-radius:22px;padding:24px;
+ box-shadow:0 24px 60px rgba(0,0,0,.35);transition:transform .3s ease,border-color .3s ease}
+.dsx-card:hover{transform:translateY(-5px);border-color:rgba(243,210,122,.65)}
+.dsx-card h3{margin:0 0 8px;color:#fff;font-size:21px}
+.dsx-price{font-size:clamp(34px,4.5vw,48px);font-weight:800;color:var(--dsx-gold2);line-height:1;margin:14px 0 4px}
+.dsx-price small{font-size:15px;font-weight:600;color:#cfd6e4}
+.dsx-cta{display:inline-flex;align-items:center;min-height:54px;padding:14px 26px;border-radius:999px;font-weight:800;
+ text-decoration:none;background:linear-gradient(135deg,var(--dsx-gold2),var(--dsx-gold));color:#141005;
+ box-shadow:0 14px 38px rgba(201,162,39,.35);transition:transform .25s ease}
+.dsx-cta:hover{transform:translateY(-3px)}
+.dsx-cta2{display:inline-flex;align-items:center;min-height:54px;padding:14px 24px;border-radius:999px;font-weight:700;
+ text-decoration:none;border:1px solid rgba(255,255,255,.5);color:#fff;margin-left:10px}
+.dsx-btns{margin-top:26px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dsx-note{font-size:14px;opacity:.85;margin-top:18px}
+.dsx a{color:var(--dsx-gold2)}
+
+/* Formulario rápido */
+.dsx-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;max-width:860px}
+.dsx-form label{font-weight:700;font-size:14px;color:#fff;display:block}
+.dsx-form input,.dsx-form textarea{width:100%;box-sizing:border-box;margin-top:6px;padding:15px 16px;border-radius:14px;
+ border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-size:16px;min-height:54px}
+.dsx-form input:focus,.dsx-form textarea:focus{outline:2px solid var(--dsx-gold2);outline-offset:2px}
+.dsx-form .full{grid-column:1/-1}
+.dsx-form button{grid-column:1/-1;min-height:58px;border:0;border-radius:999px;cursor:pointer;font:inherit;
+ font-weight:800;font-size:17px;background:linear-gradient(135deg,var(--dsx-gold2),var(--dsx-gold));color:#141005}
+.dsx-consent{display:flex;gap:10px;align-items:flex-start;font-weight:400!important;color:#cfd6e4!important}
+.dsx-consent input{width:22px;height:22px;min-height:22px;margin:2px 0 0;flex:none}
+
+@media (max-width:760px){
+ main>section.band:first-of-type h1{font-size:clamp(40px,12vw,58px)}
+ .dsx-hero-cta a,.dsx-cta,.dsx-cta2{width:100%;justify-content:center;margin-left:0}
+ .dsx-form{grid-template-columns:1fr}
+ .band-media img,.band-media video{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .dsx-reveal{opacity:1;transform:none}
+ .band-media img,.band-media video{transform:none}
+}
