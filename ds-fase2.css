@@ -17,3 +17,9 @@
 .dsx-textlink{display:inline-block;margin-top:14px;font-weight:700}
 @media(max-width:760px){.dsx-case img{height:180px}.dsx-tool{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.dsx{content-visibility:visible}}
+/* Contraste botones dorados: texto oscuro sobre dorado.
+   Gana a `.dsx a{color:var(--dsx-gold2)}` de ds-wow.css (dorado sobre dorado). */
+.dsx a.dsx-cta,a.dsx-cta,.dsx .dsx-form button,.dsx-hero-cta a:first-child{color:#141005}
+.dsx a.dsx-cta:visited,a.dsx-cta:visited,.dsx a.dsx-cta:hover,a.dsx-cta:hover,
+.dsx a.dsx-cta:focus-visible,a.dsx-cta:focus-visible{color:#141005}
+.dsx a.dsx-cta:focus-visible,a.dsx-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
