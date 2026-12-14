@@ -1,0 +1,37 @@
+/* Dreamscape fase 3 · ligera, sobre ds-fase2.* (sin tocarlos).
+   Presupuesto imprimible/PDF, vídeo de casos al pulsar, reseñas, señal 50%. */
+.ds3-video{position:relative;margin-bottom:16px}
+.ds3-video video{width:100%;height:210px;object-fit:cover;border-radius:16px;background:#0b1220;display:block}
+.ds3-play{position:absolute;left:14px;bottom:14px;min-height:44px;padding:10px 18px;border:0;border-radius:999px;
+background:#f3d27a;color:#141005;font:inherit;font-weight:800;cursor:pointer}
+.ds3-play:focus-visible,.ds3-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ds3-video.is-playing .ds3-play{display:none}
+.ds3-reviews{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;
+margin-top:26px;padding:20px;border:1px solid rgba(243,210,122,.45);border-radius:18px;background:rgba(243,210,122,.08)}
+.ds3-reviews strong{display:block;color:#fff;font-size:19px}
+.ds3-reviews span{color:#cfd6e4;line-height:1.5}
+.ds3-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
+.ds3-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 20px;
+border:1px solid #f3d27a;border-radius:999px;background:#f3d27a;color:#141005;font:inherit;font-weight:800;
+text-decoration:none;cursor:pointer}
+.ds3-btn:visited,.ds3-btn:hover{color:#141005}
+.ds3-btn--ghost{background:transparent;color:#f3d27a}
+.ds3-btn--ghost:visited,.ds3-btn--ghost:hover{color:#f3d27a}
+.ds3-senal{display:block;margin-top:8px;color:#f3d27a;font-weight:700}
+#ds3-print{display:none}
+@media(max-width:760px){.ds3-video video{height:180px}.ds3-actions .ds3-btn{flex:1 1 100%}}
+/* Presupuesto instantáneo: solo la hoja, en blanco, al imprimir/guardar PDF.
+   La clase la pone ds-fase3.js (botón y beforeprint); sin ella no se altera
+   la impresión normal de la página. */
+@media print{
+@page{margin:16mm}
+body.ds3-printing{background:#fff}
+body.ds3-printing>*:not(#ds3-print){display:none!important}
+body.ds3-printing #ds3-print{display:block;color:#111;font:15px/1.55 Arial,Helvetica,sans-serif}
+#ds3-print h1{font-size:30px;margin:0 0 4px}
+#ds3-print .ds3-p-sub{color:#444;margin-top:0}
+#ds3-print table{width:100%;border-collapse:collapse;margin:18px 0}
+#ds3-print th,#ds3-print td{border-bottom:1px solid #bbb;padding:9px 6px;text-align:left;vertical-align:top}
+#ds3-print th:last-child,#ds3-print td:last-child{text-align:right;white-space:nowrap}
+#ds3-print .ds3-p-total{font-size:20px}
+}
