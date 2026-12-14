@@ -1,0 +1,42 @@
+/* Dreamscape · pasada visual ligera 2026-12-15 · solo presentación.
+   Casos/reseñas/equipo más grandes. Sin fuentes, librerías ni imágenes nuevas:
+   reutiliza fotos/vídeos ya publicados (lazy / preload=none). */
+#casos .dsx-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+#casos .dsx-card{padding:18px;border-radius:26px}
+#casos .ds3-video video{height:300px;border-radius:20px}
+#casos .ds3-play{min-height:52px;padding:13px 22px;font-size:16px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#casos .dsx-card h3{font-size:24px;line-height:1.15}
+#casos .dsx-steps3{gap:0;margin-top:16px}
+#casos .dsx-steps3 li{position:relative;padding:12px 0 12px 26px;border-top:1px solid rgba(243,210,122,.18)}
+#casos .dsx-steps3 li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:10px;border-radius:50%;
+ background:#f3d27a;box-shadow:0 0 0 5px rgba(243,210,122,.16)}
+#casos .dsx-steps3 li:not(:last-child)::after{content:"";position:absolute;left:6px;top:34px;bottom:-6px;width:2px;
+ background:linear-gradient(180deg,rgba(243,210,122,.55),rgba(243,210,122,.08))}
+#casos .dsx-venues li{padding:11px 18px;font-size:15px;background:rgba(255,255,255,.05)}
+.ds3-reviews{padding:26px;border-radius:24px;
+ background:radial-gradient(520px 220px at 0% 0%,rgba(243,210,122,.22),transparent 65%),rgba(255,255,255,.05)}
+.ds3-reviews strong{font-size:24px}
+.ds4-g{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;flex:none;
+ background:#fff;color:#141005;font-weight:900;font-size:22px;margin-right:12px;vertical-align:middle}
+#equipo .dsx-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+#equipo .dsx-card{padding:28px;border-radius:26px}
+.ds4-person{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.ds4-ava{display:grid;place-items:center;width:72px;height:72px;border-radius:24px;flex:none;
+ background:linear-gradient(145deg,#f3d27a,#c9a227);color:#141005;font-size:26px;font-weight:900;letter-spacing:.02em;
+ box-shadow:0 16px 36px rgba(201,162,39,.32)}
+.ds4-person h3{margin:0;font-size:26px}
+.ds4-role{color:#f3d27a;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+#equipo .dsx-card p{font-size:17px}
+.ds4-strip{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin-top:20px}
+.ds4-strip img{width:100%;height:220px;object-fit:cover;border-radius:22px;display:block;background:#0b1220}
+.ds4-strip figure{margin:0;position:relative;overflow:hidden;border-radius:22px}
+.ds4-strip figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-weight:800;font-size:14px;
+ text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.dsx-card,.ds4-strip img{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ds4-strip figure:hover img{transform:scale(1.05)}
+@media(max-width:760px){
+ #casos .ds3-video video{height:240px}
+ .ds4-strip{grid-template-columns:1fr 1fr}.ds4-strip figure:first-child{grid-column:1/-1}
+ .ds4-strip img{height:180px}.ds4-ava{width:60px;height:60px;border-radius:20px}
+}
+@media(prefers-reduced-motion:reduce){.dsx-card,.ds4-strip img{transition:none}.ds4-strip figure:hover img{transform:none}}
