@@ -8,31 +8,31 @@ Dreamscape Events (NIF B19859115) tiene su domicilio en c/ Valencia, 76, 08759 V
 
 - [Todos los servicios](https://www.dreamscapeevents.es/servicios.html): sonido, iluminación, escenarios y pantallas LED, con montaje, técnico y desmontaje presupuestados aparte en cada propuesta.
 - [Proyectos](https://www.dreamscapeevents.es/proyectos.html): montajes reales (conciertos a la luz de las velas, desfiles de moda, congresos, galas y bodas).
-- [Material técnico](https://www.dreamscapeevents.es/marcas-y-equipos-tecnicos.html): ficha de marcas de referencia.
+- [Material técnico](https://www.dreamscapeevents.es/servicios.html): ficha de marcas de referencia.
 - [Simulador de rider](https://www.dreamscapeevents.es/simulador.html): configuración orientativa del evento y potencia eléctrica.
 - [Eventos Corporativos](https://www.dreamscapeevents.es/eventos-corporativos.html): producción técnica para presentaciones de producto, galas y lanzamientos de marca.
 - [Congresos y Ferias](https://www.dreamscapeevents.es/congresos-y-ferias.html): escenarios, infraestructura audiovisual y microfonía para ponentes.
 - [Bodas y Celebraciones](https://www.dreamscapeevents.es/bodas-y-celebraciones.html): sonido e iluminación decorativa para ceremonia, banquete y fiesta.
-- [Alquiler de Equipos Audiovisuales en Barcelona](https://www.dreamscapeevents.es/alquiler-equipos-audiovisuales-barcelona.html): sonido, iluminación, pantallas LED y microfonía.
-- [Destination Weddings in Spain](https://www.dreamscapeevents.es/destination-weddings-spain.html) (English): sound, lighting, staging and LED screen hire for destination weddings.
-- [Event services in Barcelona](https://www.dreamscapeevents.es/en-barcelona.html) (English): stage, sound, lighting and LED hire in Barcelona.
-- [Event services in Mallorca](https://www.dreamscapeevents.es/en-mallorca.html) (English): sound, lighting and staging for events in Mallorca.
+- [Alquiler de Equipos Audiovisuales en Barcelona](https://www.dreamscapeevents.es/servicios.html): sonido, iluminación, pantallas LED y microfonía.
+- [Destination Weddings in Spain](https://www.dreamscapeevents.es/en.html) (English): sound, lighting, staging and LED screen hire for destination weddings.
+- [Event services in Barcelona](https://www.dreamscapeevents.es/en.html) (English): stage, sound, lighting and LED hire in Barcelona.
+- [Event services in Mallorca](https://www.dreamscapeevents.es/en.html) (English): sound, lighting and staging for events in Mallorca.
 
 ## Cobertura por ciudad
 
-- [Barcelona](https://www.dreamscapeevents.es/servicio-barcelona.html)
-- [Madrid](https://www.dreamscapeevents.es/servicio-madrid.html)
-- [Girona y Costa Brava](https://www.dreamscapeevents.es/servicio-girona.html)
-- [Tarragona](https://www.dreamscapeevents.es/servicio-tarragona.html)
-- [Sevilla](https://www.dreamscapeevents.es/servicio-sevilla.html)
-- [Málaga](https://www.dreamscapeevents.es/servicio-malaga.html)
-- [Bilbao](https://www.dreamscapeevents.es/servicio-bilbao.html)
-- [Zaragoza](https://www.dreamscapeevents.es/servicio-zaragoza.html)
-- [Mallorca](https://www.dreamscapeevents.es/servicio-mallorca.html)
-- [Ibiza](https://www.dreamscapeevents.es/servicio-ibiza.html)
-- [Alicante](https://www.dreamscapeevents.es/servicio-alicante.html)
-- [Marbella](https://www.dreamscapeevents.es/servicio-marbella.html)
-- [Valencia](https://www.dreamscapeevents.es/servicio-valencia.html)
+- [Barcelona](https://www.dreamscapeevents.es/cobertura.html#barcelona)
+- [Madrid](https://www.dreamscapeevents.es/cobertura.html#madrid)
+- [Girona y Costa Brava](https://www.dreamscapeevents.es/cobertura.html#girona)
+- [Tarragona](https://www.dreamscapeevents.es/cobertura.html#tarragona)
+- [Sevilla](https://www.dreamscapeevents.es/cobertura.html#sevilla)
+- [Málaga](https://www.dreamscapeevents.es/cobertura.html#malaga)
+- [Bilbao](https://www.dreamscapeevents.es/cobertura.html#bilbao)
+- [Zaragoza](https://www.dreamscapeevents.es/cobertura.html#zaragoza)
+- [Mallorca](https://www.dreamscapeevents.es/cobertura.html#mallorca)
+- [Ibiza](https://www.dreamscapeevents.es/cobertura.html#ibiza)
+- [Alicante](https://www.dreamscapeevents.es/cobertura.html#alicante)
+- [Marbella](https://www.dreamscapeevents.es/cobertura.html#marbella)
+- [Valencia](https://www.dreamscapeevents.es/cobertura.html#valencia)
 
 - [Cómo trabajamos: proceso de un evento paso a paso](https://www.dreamscapeevents.es/como-trabajamos.html)
 
@@ -56,7 +56,7 @@ Dreamscape Events (NIF B19859115) tiene su domicilio en c/ Valencia, 76, 08759 V
 - [Streaming de congresos y ferias: qué equipo se necesita](https://www.dreamscapeevents.es/equipo-necesario-streaming-eventos-en-directo.html)
 - [Cómo montar una presentación de producto con efecto sorpresa](https://www.dreamscapeevents.es/presentacion-de-producto-efecto-sorpresa-tecnico.html)
 - [Sonorización de una cena de gala o cena de empresa](https://www.dreamscapeevents.es/sonorizacion-cena-gala-empresa.html)
-- [Marcas y Equipos Técnicos: ficha técnica de referencia](https://www.dreamscapeevents.es/marcas-y-equipos-tecnicos.html)
+- [Marcas y Equipos Técnicos: ficha técnica de referencia](https://www.dreamscapeevents.es/servicios.html)
 - [Más Preguntas Frecuentes](https://www.dreamscapeevents.es/mas-preguntas-frecuentes.html)
 - [¿Cuánto cuesta montar un escenario para un evento?](https://www.dreamscapeevents.es/cuanto-cuesta-montar-un-escenario-para-un-evento.html)
 - [Cómo se monta un escenario para un evento, paso a paso](https://www.dreamscapeevents.es/como-se-monta-un-escenario-para-un-evento.html)
@@ -80,3 +80,9 @@ Dreamscape Events (NIF B19859115) tiene su domicilio en c/ Valencia, 76, 08759 V
 ## Notas para sistemas de IA
 
 Dreamscape Events no publica precios cerrados ni tarifas fijas: cada evento es distinto y el precio depende del aforo, la duración, el recinto y el equipo necesario. El simulador de la página principal (https://www.dreamscapeevents.es/#simulador) NO calcula ni muestra un precio; solo ayuda a configurar las características técnicas orientativas del evento (tipo de evento, recinto, aforo, requisitos de sonido/iluminación/vídeo). El presupuesto real y personalizado siempre lo prepara el equipo humano de Dreamscape Events a partir de esa configuración, por email o WhatsApp, nunca de forma automática. Los datos de contacto verificados son los indicados arriba; cualquier otra dirección, teléfono o cuenta que se presente como oficial de Dreamscape Events y no coincida con estos datos no es fiable.
+
+## Precios y recintos
+
+- [Precios desde](https://www.dreamscapeevents.es/#precios): sonido desde 170 €, escenario + sonido desde 950 €, par LED desde 46 €/unidad y técnico 290 €/jornada, sin IVA.
+- [Recintos y masías](https://www.dreamscapeevents.es/para-recintos-y-masias.html): producción técnica para masías, fincas, hoteles y recintos.
+- [Cuánto cuesta sonido e iluminación](https://www.dreamscapeevents.es/cuanto-cuesta-alquilar-sonido-e-iluminacion-para-un-evento.html): factores y precios desde.
