@@ -23,3 +23,12 @@
 .dsx a.dsx-cta:visited,a.dsx-cta:visited,.dsx a.dsx-cta:hover,a.dsx-cta:hover,
 .dsx a.dsx-cta:focus-visible,a.dsx-cta:focus-visible{color:#141005}
 .dsx a.dsx-cta:focus-visible,a.dsx-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Fix hero CTA (captura 2026-12-14): con un solo enlace, :first-child y
+   :last-child coincidían y el fondo quedaba oscuro con texto oscuro.
+   Botón principal siempre dorado con texto oscuro, en todos los estados. */
+.dsx-hero-cta a:first-child,.dsx-hero-cta a:first-child:visited,
+.dsx-hero-cta a:first-child:hover,.dsx-hero-cta a:first-child:focus-visible{
+background:linear-gradient(135deg,#f3d27a,#c9a227);color:#141005;
+border:1px solid rgba(243,210,122,.9);box-shadow:0 14px 38px rgba(201,162,39,.38)}
+.dsx-hero-cta a:first-child:focus-visible{outline:3px solid #fff;outline-offset:3px}

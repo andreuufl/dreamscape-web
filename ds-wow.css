@@ -28,7 +28,7 @@ main>section.band:first-of-type .band-media img{animation:dsx-kenburns 24s ease-
  font-weight:700;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
 .dsx-hero-cta a:first-child{background:linear-gradient(135deg,var(--dsx-gold2),var(--dsx-gold));color:#141005;
  box-shadow:0 14px 38px rgba(201,162,39,.38)}
-.dsx-hero-cta a:last-child{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);
+.dsx-hero-cta a:not(:first-child){border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);
  backdrop-filter:blur(8px)}
 .dsx-hero-cta a:hover{transform:translateY(-3px)}
 .dsx-micro{font-size:14px;opacity:.82;margin-top:12px}
