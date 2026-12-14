@@ -1,0 +1,21 @@
+/* Dreamscape · nivel web ligero 2026-12-15 · SEO local + flujo Odoo.
+   Sin fuentes/librerías/imágenes nuevas. Vídeos preload=none, fotos lazy. */
+.ds5-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ds5-links a,.ds5-case-link{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;
+ border:1px solid rgba(243,210,122,.45);border-radius:999px;color:#f3d27a;font-weight:800;
+ text-decoration:none;background:rgba(0,0,0,.28)}
+.ds5-links a:hover,.ds5-case-link:hover{background:rgba(243,210,122,.16)}
+.ds5-links a:focus-visible,.ds5-case-link:focus-visible{outline:3px solid #f3d27a;outline-offset:3px}
+#cobertura .band-meta a{color:inherit;text-decoration:none}
+#cobertura .band-meta a:hover{text-decoration:underline;text-underline-offset:4px}
+.ds5-case-link{margin-top:14px;font-size:15px}
+#casos .dsx-venues a{color:inherit;text-decoration:none}
+#casos .dsx-venues a:hover{text-decoration:underline;text-underline-offset:4px}
+.ds5-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;
+ margin:20px 0;padding:0;list-style:none}
+.ds5-flow li{padding:16px;border-radius:20px;background:rgba(255,255,255,.05);
+ border:1px solid rgba(243,210,122,.22)}
+.ds5-flow b{display:block;color:#f3d27a;margin-bottom:6px}
+.ds5-odoo{border-left:4px solid #f3d27a;padding:4px 0 4px 14px}
+@media(max-width:760px){.ds5-links a{flex:1 1 auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.ds5-links a,.ds5-case-link{transition:none}}
