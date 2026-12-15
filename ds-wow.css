@@ -95,3 +95,14 @@ main>section.band:first-of-type .band-media img{animation:dsx-kenburns 24s ease-
  .dsx-reveal{opacity:1;transform:none}
  .band-media img,.band-media video{transform:none}
 }
+
+/* Auditoría 2026-12-15: raíz del botón invisible.
+   `.dsx a{color:dorado}` (0,1,1) ganaba a `.dsx-cta`/`.ds3-btn` (0,1,0):
+   texto dorado sobre fondo dorado. Estos overrides van al final y con
+   mayor especificidad para que no se repita en ninguna página con ds-wow. */
+.dsx a.dsx-cta,.dsx a.dsx-cta:visited,.dsx a.dsx-cta:hover,.dsx a.dsx-cta:focus-visible{color:#141005}
+.dsx a.dsx-cta2,.dsx a.dsx-cta2:visited,.dsx a.dsx-cta2:hover,.dsx a.dsx-cta2:focus-visible{color:#fff}
+.dsx a.ds3-btn,.dsx a.ds3-btn:visited,.dsx a.ds3-btn:hover,.dsx a.ds3-btn:focus-visible{color:#141005}
+.dsx a.ds3-btn--ghost,.dsx a.ds3-btn--ghost:visited,.dsx a.ds3-btn--ghost:hover,.dsx a.ds3-btn--ghost:focus-visible{color:#f3d27a}
+.dsx-hero-cta a:first-child,.dsx-hero-cta a:first-child:visited{color:#141005}
+.dsx-hero-cta a:not(:first-child),.dsx-hero-cta a:not(:first-child):visited{color:#fff}
