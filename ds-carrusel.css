@@ -1,0 +1,39 @@
+/* Carruseles horizontales: misma información, página mucho más compacta. */
+.dsx{padding:clamp(42px,7vw,76px) 0}
+.sec{padding-top:clamp(42px,7vw,76px);padding-bottom:clamp(42px,7vw,76px)}
+.ds-rail-wrap{position:relative}
+.ds-rail{display:flex!important;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:8px}
+.ds-rail::-webkit-scrollbar{display:none}
+.ds-rail>*{flex:0 0 min(82vw,360px);scroll-snap-align:start;min-width:0}
+.ds-rail:focus-visible{outline:3px solid #f3d27a;outline-offset:3px}
+.dsx .ds-rail{width:100vw;margin-left:calc(50% - 50vw);padding-left:max(22px,calc((100vw - 1180px)/2 + 22px));padding-right:22px;box-sizing:border-box}
+#casos .ds-rail>*{flex-basis:min(86vw,400px)}
+#precios .ds-rail>*,#paquetes .ds-rail>*,#cliente .ds-rail>*{flex-basis:min(78vw,320px)}
+.doors.ds-rail{padding-left:22px;padding-right:22px;box-sizing:border-box}
+.doors.ds-rail>*{flex-basis:min(78vw,340px)}
+.ds-rail--steps{list-style:none}
+.ds-rail--steps>*{flex-basis:min(82vw,340px)}
+.ds-rail-head{display:flex;justify-content:space-between;gap:16px;padding:28px 22px 12px;color:#f3d27a;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;background:#070b16}
+.ds-rail-head span:last-child{color:#cfd6e4;letter-spacing:0;text-transform:none;font-weight:600}
+.ds-rail--servicios{gap:14px;padding:0 14px 14px;background:#070b16;box-sizing:border-box}
+.ds-rail--servicios>*{flex-basis:min(88vw,760px);min-height:min(72svh,640px);border-radius:22px;overflow:hidden}
+.ds-rail--servicios .panel{display:flex;flex-direction:column}
+.ds-rail--servicios .panel-media{flex:0 0 42%;min-height:220px;overflow:hidden}
+.ds-rail--servicios .panel-media img,.ds-rail--servicios .panel-media video{width:100%;height:100%;object-fit:cover}
+.ds-rail--servicios .panel-in{flex:1;display:flex;align-items:center;padding:28px}
+.ds-rail--servicios .band-in{padding:28px}
+.ds-rail-nav{position:absolute;right:18px;top:-54px;display:flex;gap:8px;z-index:3}
+.ds-rail-nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,210,122,.65);background:rgba(7,11,22,.88);color:#f3d27a;font-size:22px;line-height:1;cursor:pointer}
+.ds-rail-nav button:disabled{opacity:.35;cursor:default}
+.ds-rail-nav button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ds-rail--servicios+.ds-rail-nav,.ds-rail-wrap--servicios .ds-rail-nav{top:12px}
+@media(min-width:900px){
+ .ds-rail--steps{overflow:visible}
+ .ds-rail--steps>*{flex:1 1 0}
+ .ds-rail-wrap--steps .ds-rail-nav{display:none}
+}
+@media(max-width:760px){
+ .ds-rail--servicios>*{flex-basis:88vw;min-height:min(68svh,560px)}
+ .ds-rail-nav{right:12px}
+}
+@media(prefers-reduced-motion:reduce){.ds-rail{scroll-behavior:auto}}
