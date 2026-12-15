@@ -61,9 +61,9 @@
     if (has('sonido') || has('luz')) {
       var n = has('sonido') && has('luz') && g >= 250 ? 2 : 1;
       techs.push(n + (n > 1 ? ' técnicos' : ' técnico') + ' de sonido e iluminación');
-      px.push(['Técnico en cabina', n + (n > 1 ? ' técnicos' : ' técnico') + ' · jornada de hasta 8 h · 280 € cada uno', n * 280]);
+      /* técnico sin precio publicado */
     }
-    if (has('video')) { techs.push('técnico de vídeo'); px.push(['Técnico de vídeo', 'Operador de pantalla LED · jornada · 280 €', 280]); }
+    if (has('video')) { techs.push('técnico de vídeo');  }
     eq.push(['Equipo humano', (techs.join(' y ') || 'Técnico') + ' presentes durante todo el evento']);
     px.push(['Desplazamiento', 'Barcelona y área metropolitana · otros destinos a presupuesto', 90]);
 

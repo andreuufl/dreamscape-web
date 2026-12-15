@@ -1,5 +1,5 @@
 /* Dreamscape · nivel web ligero: presupuesto instantáneo -> WhatsApp -> borrador Odoo.
-   Solo compone el mensaje con el desglose «desde» ya publicado (170/950/46/290 € + IVA,
+   Solo compone el mensaje con el desglose «desde» ya publicado (170/950/46 € + IVA,
    sin transporte). No envía datos a ningún servidor. */
 (function () {
   "use strict";
@@ -17,12 +17,11 @@
     if (!baseSel || !parsSel) return;
     var base = parseInt(baseSel.value || "170", 10);
     var pars = parseInt(parsSel.value || "0", 10);
-    var tec = $("dsf-tecnico") && $("dsf-tecnico").checked;
-    var desde = base + pars * 46 + (tec ? 290 : 0);
+    var tec = false; /* técnico sin precio publicado */
+    var desde = base + pars * 46;
     var hasta = Math.round(desde * 1.4 / 10) * 10;
     var lineas = [baseSel.options[baseSel.selectedIndex].text];
     if (pars) lineas.push(pars + " par LED × 46 €");
-    if (tec) lineas.push("Técnico en directo · 290 €");
     var msg = "Hola Dreamscape Events, he calculado mi presupuesto instantáneo orientativo: " +
       lineas.join(" + ") + " = rango " + eur(desde) + " – " + eur(hasta) + " + IVA por jornada " +
       "(sin transporte; detalladlo según el lugar en la propuesta). " +

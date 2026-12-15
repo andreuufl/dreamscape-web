@@ -2,7 +2,7 @@
    - Presupuesto instantáneo imprimible/PDF desde la calculadora (window.print).
    - Vídeo de casos existente: preload="none", sin src hasta pulsar.
    - Señal 50%: solicitud/enlace solo tras aceptar (WhatsApp, sin pasarela).
-   Tarifas «desde» sin IVA: las mismas de ds-fase2.js (170/950/46/290). */
+   Tarifas «desde» sin IVA: las mismas de ds-fase2.js (170/950/46). */
 (function () {
   "use strict";
   function $(id) { return document.getElementById(id); }
@@ -20,13 +20,12 @@
     if (!baseSel || !parsSel) return null;
     var base = parseInt(baseSel.value || "170", 10);
     var pars = parseInt(parsSel.value || "0", 10);
-    var tec = $("dsf-tecnico").checked;
-    var desde = base + pars * 46 + (tec ? 290 : 0);
+    var tec = false; /* técnico sin precio publicado */
+    var desde = base + pars * 46;
     var hasta = Math.round(desde * 1.4 / 10) * 10;
     var lineas = [[baseSel.options[baseSel.selectedIndex].text.split(" · ")[0],
                    "Base por jornada", base]];
     if (pars) lineas.push(["Iluminación", pars + " par LED × 46 €", pars * 46]);
-    if (tec) lineas.push(["Técnico en directo", "1 jornada", 290]);
     return { desde: desde, hasta: hasta, lineas: lineas,
              senal: [Math.round(desde / 2), Math.round(hasta / 2)] };
   }

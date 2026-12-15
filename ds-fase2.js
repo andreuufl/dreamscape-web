@@ -1,7 +1,7 @@
 /* Dreamscape fase 2 · fecha libre + calculadora orientativa.
    Sin backend ni dependencias: compone un WhatsApp con los datos.
    Tarifas «desde» publicadas (sin IVA): sonido 170, escenario+sonido 950,
-   par LED 46/ud, técnico 290/jornada. */
+   par LED 46/ud. */
 (function () {
   "use strict";
   var WA = "https://wa.me/34613089894?text=";
@@ -31,7 +31,7 @@
     var updCalc = function () {
       var base = parseInt(val("dsf-base") || "170", 10);
       var pars = parseInt(val("dsf-pars") || "0", 10);
-      var tec = document.getElementById("dsf-tecnico").checked ? 290 : 0;
+      var tec = 0; /* técnico sin precio publicado: solo material */
       var desde = base + pars * 46 + tec;
       var hasta = Math.round(desde * 1.4 / 10) * 10;
       out.textContent = eur(desde) + " – " + eur(hasta) + " + IVA";
