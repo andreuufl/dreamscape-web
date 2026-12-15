@@ -1,4 +1,4 @@
-/* Dreamscape: demo WhatsApp, chatbot FAQ y captación fecha libre. Sin envío real en la demo. */
+/* Dreamscape: demo WhatsApp, chatbot FAQ y un solo apartado de evento. Sin envío real en la demo. */
 (function(){"use strict";
 var WA="34613089894",reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
@@ -22,7 +22,7 @@ var fab=document.getElementById("dso-fab"),panel=document.getElementById("dso-pa
 function say(t,who){var d=document.createElement("div");d.className="dso-msg "+(who||"in");d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
 var answers=[
  [/precio|cuesta|cuánto|cuanto|presupuesto/i,"Referencias de material: sonido evento pequeño desde 170 € + IVA, escenario + sonido desde 950 € + IVA y par LED desde 46 € + IVA. La propuesta cerrada llega en <24 h con fecha, lugar y aforo."],
- [/fecha|libre|disponib|reserva/i,"Dinos fecha, lugar y tipo de evento por WhatsApp y te confirmamos disponibilidad. La fecha queda reservada con la señal del 50 % tras aceptar la propuesta."],
+ [/fecha|libre|disponib|reserva/i,"Pon fecha, lugar y tipo en el único apartado «Cuéntanos tu evento» de esta página y te confirmamos disponibilidad. La fecha queda reservada con la señal del 50 % tras aceptar la propuesta."],
  [/boda|mas[ií]a/i,"En bodas sonorizamos ceremonia, aperitivo y fiesta por zonas, con luz de ambiente. Mira la demo de esta página y cuéntanos fecha y masía."],
  [/congreso|pantalla|led|streaming/i,"Para congresos: pantalla LED legible, microfonía multicanal, realización y streaming si lo necesitas. Dinos aforo y distancia a la última fila."],
  [/madrid|valencia|barcelona|viaj|desplaz/i,"Base en Barcelona y capacidad en Madrid y Valencia, con desplazamiento a toda España. El transporte se detalla en la propuesta según el lugar."],
@@ -35,21 +35,19 @@ if(fab&&panel){fab.addEventListener("click",function(){var open=panel.classList.
  document.getElementById("dso-close").addEventListener("click",function(){panel.classList.remove("open");fab.setAttribute("aria-expanded","false");fab.focus()});
  document.querySelectorAll("[data-dso-q]").forEach(function(b){b.addEventListener("click",function(){answer(b.dataset.dsoQ)})});
  document.getElementById("dso-ask").addEventListener("submit",function(e){e.preventDefault();var i=document.getElementById("dso-input");if(i.value.trim()){answer(i.value.trim());i.value=""}});}
-/* Captación: popup fecha libre -> WhatsApp (sin descuento inventado, sin guardar datos) */
-var pop=document.getElementById("dso-pop");
-function store(k,v){try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}}
-function stored(k){try{return localStorage.getItem(k)}catch(e){return null}}
-function closePop(days){pop.classList.remove("open");store("dso_pop",String(Date.now()+days*864e5))}
-if(pop){var until=+stored("dso_pop")||0,shown=false;
- function maybe(){if(shown||Date.now()<until||!stored("dreamscape_cookies_accepted"))return;shown=true;pop.classList.add("open")}
- setTimeout(maybe,35000);
- addEventListener("scroll",function(){var h=document.documentElement;if(h.scrollTop/(h.scrollHeight-innerHeight)>.6)maybe()},{passive:true});
- document.getElementById("dso-pop-x").addEventListener("click",function(){closePop(14)});
- document.getElementById("dso-pop-later").addEventListener("click",function(){closePop(30)});
- pop.addEventListener("click",function(e){if(e.target===pop)closePop(14)});
- addEventListener("keydown",function(e){if(e.key==="Escape"){if(pop.classList.contains("open"))closePop(14);if(panel)panel.classList.remove("open")}});
- function upd(){var f=document.getElementById("dso-f").value,l=document.getElementById("dso-l").value.trim(),t=document.getElementById("dso-t").value;
-  document.getElementById("dso-go").href=wa("Hola Dreamscape Events, ¿tenéis libre esta fecha?\nFecha: "+f+"\nLugar: "+l+"\nTipo de evento: "+t+"\nPersonas: ")}
- ["dso-f","dso-l","dso-t"].forEach(function(id){document.getElementById(id).addEventListener("input",upd)});upd();
- document.getElementById("dso-go").addEventListener("click",function(){closePop(90)});}
+/* Correo: reutiliza el único apartado del evento, sin pedirlo otra vez */
+var ef=document.getElementById("ds-email-form");
+if(ef)ef.addEventListener("submit",function(e){
+ function v(id){var el=document.getElementById(id);return el?el.value.trim():""}
+ var nombre=v("ds3-c-nombre");
+ if(!nombre){e.preventDefault();var n=document.getElementById("ds3-c-nombre");n.focus();n.setCustomValidity("Pon tu nombre o empresa para responderte por correo.");n.reportValidity();n.addEventListener("input",function(){n.setCustomValidity("")},{once:true});return}
+ var base=document.getElementById("dsf-base"),pars=document.getElementById("dsf-pars"),rango=document.getElementById("dsf-rango");
+ document.getElementById("ds-email-nombre").value=nombre;
+ document.getElementById("ds-email-detalles").value=
+  "Fecha: "+(v("ds3-c-fecha")||"por confirmar")+" · Lugar: "+(v("ds3-c-lugar")||"por confirmar")+
+  " · Tipo: "+(v("ds5-tipo")||"por confirmar")+" · Personas: "+(v("ds5-aforo")||"por confirmar")+
+  " · Material: "+base.options[base.selectedIndex].text+" · "+pars.options[pars.selectedIndex].text+
+  " · Rango orientativo web: "+rango.textContent;
+});
+addEventListener("keydown",function(e){if(e.key==="Escape"&&panel)panel.classList.remove("open")});
 })();
