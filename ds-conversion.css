@@ -1,0 +1,15 @@
+/* Conversión WhatsApp: CTA siempre visible, sin tapar contenido */
+.at-top .wa-fab{transform:none;opacity:1;pointer-events:auto}
+.wa-fab{background:#25d366;color:#052e1b}
+.ds-wa-hero{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ds-wa-secondary{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid rgba(255,255,255,.75);border-radius:999px;color:#fff;text-decoration:none;font-weight:600}
+.ds-wa-card{display:inline-block;padding:10px 0;font-weight:700;color:#25d366;text-decoration:none}
+.ds-wa-form{display:inline-flex;margin:6px 0 18px}
+@media (max-width:760px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .wa-fab{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));min-height:58px;justify-content:center;padding:0 16px;font-size:13px;z-index:75}
+  .has-cookie .wa-fab{bottom:calc(12px + env(safe-area-inset-bottom))}
+  .cookie{bottom:calc(82px + env(safe-area-inset-bottom))}
+  .ds-wa-hero a{flex:1 1 100%;justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.wa-fab{transition:none}}
