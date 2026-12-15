@@ -44,3 +44,22 @@ body.ds3-printing #ds3-print{display:block;color:#111;font:15px/1.55 Arial,Helve
 background:linear-gradient(135deg,#f3d27a,#c9a227);color:#141005;
 border:1px solid rgba(243,210,122,.9);box-shadow:0 14px 38px rgba(201,162,39,.38)}
 .dsx-hero-cta a:first-child:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Fix contraste botones dorados (captura móvil 2026-12-15): `.dsx a` de
+   ds-wow.css ganaba a `.ds3-btn` y el texto quedaba dorado sobre dorado
+   (reseñas Google y CTA de la señal). Texto oscuro legible en todos los
+   estados; la variante ghost sigue dorada sobre fondo transparente. */
+.dsx a.ds3-btn:not(.ds3-btn--ghost),a.ds3-btn:not(.ds3-btn--ghost),
+.dsx a.ds3-btn:not(.ds3-btn--ghost):visited,a.ds3-btn:not(.ds3-btn--ghost):visited,
+.dsx a.ds3-btn:not(.ds3-btn--ghost):hover,a.ds3-btn:not(.ds3-btn--ghost):hover,
+.dsx a.ds3-btn:not(.ds3-btn--ghost):focus-visible,a.ds3-btn:not(.ds3-btn--ghost):focus-visible,
+.dsx a.ds3-btn:not(.ds3-btn--ghost):active,a.ds3-btn:not(.ds3-btn--ghost):active{
+background:#f3d27a;color:#141005}
+.dsx a.ds3-btn--ghost,a.ds3-btn--ghost,
+.dsx a.ds3-btn--ghost:visited,a.ds3-btn--ghost:visited,
+.dsx a.ds3-btn--ghost:hover,a.ds3-btn--ghost:hover,
+.dsx a.ds3-btn--ghost:focus-visible,a.ds3-btn--ghost:focus-visible{
+background:transparent;color:#f3d27a}
+/* Similar auditado: `.dsx a` también pisaba el blanco de .dsx-cta2. */
+.dsx a.dsx-cta2,.dsx a.dsx-cta2:visited,.dsx a.dsx-cta2:hover,
+.dsx a.dsx-cta2:focus-visible{color:#fff}
