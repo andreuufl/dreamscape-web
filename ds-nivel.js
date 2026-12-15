@@ -1,4 +1,4 @@
-/* Dreamscape · nivel web ligero: presupuesto instantáneo -> WhatsApp -> borrador Odoo.
+/* Dreamscape · nivel web ligero: presupuesto instantáneo -> WhatsApp -> propuesta.
    Solo compone el mensaje con el desglose «desde» ya publicado (170/950/46 € + IVA,
    sin transporte). No envía datos a ningún servidor. */
 (function () {
@@ -30,7 +30,7 @@
       " · Lugar/ciudad: " + (val("ds3-c-lugar") || "por confirmar") +
       " · Tipo de evento: " + (val("ds5-tipo") || "por confirmar") +
       " · Personas aprox.: " + (val("ds5-aforo") || "por confirmar") +
-      ". Revisad stock y disponibilidad y enviadme el borrador de propuesta en Odoo para revisarlo. " +
+      ". Revisad stock y disponibilidad y enviadme la propuesta para revisarla. " +
       "Si falta material, buscad un proveedor competitivo y cerrad el precio solo con el coste real confirmado.";
     cta.href = "https://wa.me/34613089894?text=" + encodeURIComponent(msg);
     var extra = $("ds5-p-extra");

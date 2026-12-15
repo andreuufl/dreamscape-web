@@ -1,4 +1,4 @@
-/* Dreamscape · nivel web ligero 2026-12-15 · SEO local + flujo Odoo.
+/* Dreamscape · nivel web ligero 2026-12-15 · SEO local + flujo propuesta.
    Sin fuentes/librerías/imágenes nuevas. Vídeos preload=none, fotos lazy. */
 .ds5-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .ds5-links a,.ds5-case-link{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;
@@ -16,6 +16,6 @@
 .ds5-flow li{padding:16px;border-radius:20px;background:rgba(255,255,255,.05);
  border:1px solid rgba(243,210,122,.22)}
 .ds5-flow b{display:block;color:#f3d27a;margin-bottom:6px}
-.ds5-odoo{border-left:4px solid #f3d27a;padding:4px 0 4px 14px}
+.ds5-propuesta{border-left:4px solid #f3d27a;padding:4px 0 4px 14px}
 @media(max-width:760px){.ds5-links a{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.ds5-links a,.ds5-case-link{transition:none}}
