@@ -1,15 +1,42 @@
-/* Conversión WhatsApp: CTA siempre visible, sin tapar contenido */
+/* Conversión WhatsApp + casos/reseñas 2026-12-15b · sobre ds-*.css, sin fuentes ni librerías.
+   Contraste verificado: #052e1b sobre #25d366 = 7,5:1 · #25d366 sobre fondo oscuro ≈ 10:1. */
 .at-top .wa-fab{transform:none;opacity:1;pointer-events:auto}
-.wa-fab{background:#25d366;color:#052e1b}
+.wa-fab{background:#25d366;color:#052e1b;min-height:54px}
 .ds-wa-hero{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .ds-wa-secondary{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid rgba(255,255,255,.75);border-radius:999px;color:#fff;text-decoration:none;font-weight:600}
-.ds-wa-card{display:inline-block;padding:10px 0;font-weight:700;color:#25d366;text-decoration:none}
+a.ds-wa-card,.dsx a.ds-wa-card{display:inline-flex;align-items:center;min-height:44px;padding:6px 0;font-weight:700;color:#25d366;text-decoration:none}
 .ds-wa-form{display:inline-flex;margin:6px 0 18px}
+/* WhatsApp por servicio/caso/cobertura: objetivo táctil ≥44px, no solo color */
+a.ds-wa-inline,.dsx a.ds-wa-inline{display:inline-flex;align-items:center;min-height:44px;margin-left:14px;padding:6px 2px;font-weight:700;color:#25d366;text-decoration:none}
+a.ds-wa-card:hover,a.ds-wa-inline:hover{color:#25d366;text-decoration:underline;text-underline-offset:4px}
+.ds-case-wa{margin-left:10px}
+/* Foco visible en todos los CTA (teclado) */
+.wa-fab:focus-visible,.ds-wa-secondary:focus-visible,.ds-wa-card:focus-visible,
+.ds-wa-inline:focus-visible,.ds-review-btn:focus-visible,summary:focus-visible{
+  outline:3px solid #fff;outline-offset:3px}
+/* Casos: foto real (póster ya publicado, lazy) y vídeo encima solo al pulsar.
+   Sin JS se ve la foto; ds-fase3.js añade .is-playing al contenedor. */
+#casos .ds-case-media{position:relative}
+#casos .ds-case-media img{display:block;width:100%;height:300px;object-fit:cover;
+  border-radius:20px;margin:0;background:#0b1220}
+#casos .ds-case-media video{position:absolute;inset:0;width:100%;height:100%;
+  opacity:0;pointer-events:none}
+#casos .ds-case-media.is-playing video{opacity:1;pointer-events:auto}
+#casos .ds-case-media .ds3-play{z-index:2}
+/* Reseñas Google: qué contar, sin nota ni estrellas inventadas */
+.ds-review-copy{flex:1 1 420px;min-width:0}
+.ds-review-prompts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.ds-review-prompts li{border:1px solid rgba(243,210,122,.45);border-radius:999px;
+  padding:6px 14px;font-size:14px;font-weight:700;color:#f3d27a}
+.ds-review-btn{flex:none}
 @media (max-width:760px){
   body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
   .wa-fab{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));min-height:58px;justify-content:center;padding:0 16px;font-size:13px;z-index:75}
   .has-cookie .wa-fab{bottom:calc(12px + env(safe-area-inset-bottom))}
   .cookie{bottom:calc(82px + env(safe-area-inset-bottom))}
   .ds-wa-hero a{flex:1 1 100%;justify-content:center;text-align:center}
+  .ds-wa-inline{margin-left:0}
+  #casos .ds-case-media img{height:240px}
+  .ds-review-btn{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:reduce){.wa-fab{transition:none}}
