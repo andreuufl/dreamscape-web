@@ -1,0 +1,45 @@
+/* Dreamscape nivel Orikon: demo WhatsApp + chatbot FAQ + captación. Ligero, sin librerías. */
+.dso-demo{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:28px;align-items:center;margin-top:22px}
+.dso-phone{background:#0b141a;border:1px solid #ffffff2b;border-radius:34px;padding:12px;box-shadow:0 24px 60px #0008;max-width:380px;width:100%;margin:auto}
+.dso-screen{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='8' cy='8' r='1' fill='%23ffffff14'/%3E%3C/svg%3E");border-radius:24px;overflow:hidden;min-height:430px;display:flex;flex-direction:column}
+.dso-head{background:#1f2c34;color:#e9edef;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px}
+.dso-ava{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#c9a227,#7a5c00);color:#111;display:grid;place-items:center;font-weight:800;flex:none}
+.dso-head small{display:block;color:#8696a0}
+.dso-chat{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dso-msg{max-width:86%;padding:9px 11px;border-radius:10px;font-size:14px;line-height:1.45;opacity:0;transform:translateY(8px);transition:.35s}
+.dso-msg.in{align-self:flex-start;background:#1f2c34;color:#e9edef;border-top-left-radius:2px}
+.dso-msg.out{align-self:flex-end;background:#005c4b;color:#e7ffdb;border-top-right-radius:2px}
+.dso-msg.sys{align-self:center;background:#182229;color:#ffd279;font-size:12px;text-align:center}
+.dso-msg.on{opacity:1;transform:none}
+.dso-bar{height:4px;background:#ffffff22}.dso-bar i{display:block;height:100%;width:0;background:#25d366;transition:width .4s}
+.dso-scenes{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.dso-chip,.dso-replay{min-height:44px;padding:10px 14px;border-radius:999px;border:1px solid #c9a22788;background:transparent;color:inherit;cursor:pointer;font:inherit}
+.dso-chip[aria-pressed="true"]{background:#c9a227;color:#111;font-weight:700}
+.dso-points{display:grid;gap:12px;margin:18px 0}
+.dso-points article{border:1px solid #ffffff22;border-radius:16px;padding:16px}
+.dso-points h3{margin:0 0 6px}.dso-points p{margin:0;opacity:.85}
+.dso-fab{position:fixed;left:16px;bottom:16px;z-index:76;min-height:52px;padding:12px 18px;border-radius:999px;border:1px solid #c9a227;background:#0b1220;color:#f3d27a;font:700 15px inherit;cursor:pointer;box-shadow:0 12px 32px #0009}
+.dso-panel{position:fixed;left:16px;bottom:80px;z-index:77;width:min(360px,calc(100vw - 32px));max-height:min(560px,calc(100dvh - 110px));display:none;flex-direction:column;background:#0e1729;color:#f4f1e6;border:1px solid #c9a22766;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px #000a}
+.dso-panel.open{display:flex}
+.dso-panel header{padding:16px;background:#101a2e;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.dso-panel header strong{display:block}.dso-panel header small{opacity:.75}
+.dso-x{background:none;border:0;color:inherit;font-size:24px;cursor:pointer;min-width:44px;min-height:44px}
+.dso-log{padding:14px;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.dso-log .dso-msg{opacity:1;transform:none}
+.dso-quick{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.dso-quick button{min-height:40px;border-radius:999px;border:1px solid #c9a22788;background:transparent;color:#f3d27a;padding:8px 11px;cursor:pointer;font:inherit;font-size:13px}
+.dso-ask{display:flex;gap:8px;padding:12px;border-top:1px solid #ffffff22}
+.dso-ask input{flex:1;min-width:0;min-height:46px;border-radius:12px;border:1px solid #ffffff33;background:#0b1220;color:#fff;padding:10px}
+.dso-ask button{min-height:46px;border-radius:12px;border:0;background:#c9a227;color:#111;font-weight:800;padding:10px 14px;cursor:pointer}
+.dso-pop{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:18px;background:#04070dcc}
+.dso-pop.open{display:grid}
+.dso-card{width:min(440px,100%);background:#0e1729;color:#f4f1e6;border:1px solid #c9a22788;border-radius:24px;padding:26px;position:relative;box-shadow:0 30px 80px #000}
+.dso-card h2{margin:6px 0 10px;font-size:30px;line-height:1.1}.dso-card p{opacity:.88}
+.dso-card label{display:block;margin:12px 0;font-weight:600}
+.dso-card input,.dso-card select{width:100%;min-height:48px;margin-top:6px;border-radius:12px;border:1px solid #ffffff33;background:#0b1220;color:#fff;padding:11px;font:inherit}
+.dso-card .dso-x{position:absolute;right:8px;top:8px}
+.dso-go{display:block;text-align:center;background:#25d366;color:#052e1b!important;font-weight:800;border-radius:999px;padding:15px;margin-top:16px;text-decoration:none}
+.dso-later{display:block;margin:10px auto 0;background:none;border:0;color:#f3d27a;min-height:44px;cursor:pointer;font:inherit}
+.dso-fab:focus-visible,.dso-chip:focus-visible,.dso-quick button:focus-visible,.dso-ask button:focus-visible,.dso-go:focus-visible{outline:3px solid #f3d27a;outline-offset:2px}
+@media(max-width:820px){.dso-demo{grid-template-columns:1fr}.dso-fab{bottom:calc(84px + env(safe-area-inset-bottom));left:12px}.dso-panel{bottom:calc(148px + env(safe-area-inset-bottom));left:12px}}
+@media(prefers-reduced-motion:reduce){.dso-msg,.dso-bar i{transition:none}}
