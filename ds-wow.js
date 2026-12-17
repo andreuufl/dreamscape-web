@@ -62,14 +62,14 @@
 (function (d) {
   function credit() {
     if (d.querySelector('.ds-credit')) return;
-    var p = d.querySelector('.ftr-bot p') || d.querySelector('footer.dsx p') || d.querySelector('footer p');
-    if (!p) return;
+    var bot = d.querySelector('.ftr-bot'), box = bot || d.querySelector('footer .wrap') || d.querySelector('footer');
+    if (!box) return;
     var l = (d.documentElement.lang || 'es').slice(0, 2), t = { en: 'Website designed and built by ', ca: 'Web dissenyada i creada per ' }[l] || 'Web diseñada y creada por ';
-    var s = d.createElement('span'), a = d.createElement('a');
+    var s = d.createElement('p'), a = d.createElement('a');
     s.className = 'ds-credit';
-    s.style.cssText = 'display:block;margin-top:6px;font-size:.92em;opacity:.8';
+    s.style.cssText = 'flex-basis:100%;width:100%;text-align:center;margin:10px 0 84px;font-size:.88em;opacity:.85';
     a.href = 'https://orikonstudio.es/'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Orikon Studio';
-    s.appendChild(d.createTextNode(t)); s.appendChild(a); p.appendChild(s);
+    s.appendChild(d.createTextNode(t)); s.appendChild(a); box.appendChild(s);
   }
   d.readyState === 'loading' ? d.addEventListener('DOMContentLoaded', credit) : credit();
 })(document);
