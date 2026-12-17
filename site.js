@@ -171,3 +171,19 @@
     d.querySelectorAll('[data-cookie="settings"]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); show(); }); });
   }
 })(document, window);
+
+/* Crédito del pie: web de Orikon Studio */
+(function (d) {
+  function credit() {
+    if (d.querySelector('.ds-credit')) return;
+    var p = d.querySelector('.ftr-bot p') || d.querySelector('footer.dsx p') || d.querySelector('footer p');
+    if (!p) return;
+    var l = (d.documentElement.lang || 'es').slice(0, 2), t = { en: 'Website designed and built by ', ca: 'Web dissenyada i creada per ' }[l] || 'Web diseñada y creada por ';
+    var s = d.createElement('span'), a = d.createElement('a');
+    s.className = 'ds-credit';
+    s.style.cssText = 'display:block;margin-top:6px;font-size:.92em;opacity:.8';
+    a.href = 'https://orikonstudio.es/'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Orikon Studio';
+    s.appendChild(d.createTextNode(t)); s.appendChild(a); p.appendChild(s);
+  }
+  d.readyState === 'loading' ? d.addEventListener('DOMContentLoaded', credit) : credit();
+})(document);
