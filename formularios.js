@@ -44,7 +44,7 @@
     }
     next.addEventListener('click', function () {
       go(2, true);
-      if (typeof window.gtag === 'function') window.gtag('event', 'form_paso2');
+      if (typeof window.gtag === 'function') window.gtag('event', 'form_paso2', { page: window.location.pathname });
     });
     back.addEventListener('click', function () { go(1, true); });
     go(1, false);

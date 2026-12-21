@@ -112,9 +112,17 @@
     var msg = es ? 'Hola Dreamscape Events, quiero pedir presupuesto para ' + t + '.\nFecha: \nLugar: \nInvitados: ' : "Hi Dreamscape Events, I'd like a quote for " + t + '.\nDate: \nVenue: \nGuests: ';
     d.querySelectorAll('a[href*="wa.me/34613089894"]').forEach(function (a) {
       if (!a.hasAttribute('data-keep')) a.href = 'https://wa.me/34613089894?text=' + encodeURIComponent(msg);
-      a.addEventListener('click', function () { track('click_whatsapp', { link_location: a.getAttribute('data-loc') || 'web' }); });
+      a.addEventListener('click', function () { track('click_whatsapp', { link_location: a.getAttribute('data-loc') || 'web', page: w.location.pathname }); });
     });
-    d.querySelectorAll('a[href^="tel:"]').forEach(function (a) { a.addEventListener('click', function () { track('click_phone', { link_location: a.getAttribute('data-loc') || 'web' }); }); });
+    d.querySelectorAll('a[href^="tel:"]').forEach(function (a) { a.addEventListener('click', function () { track('click_phone', { link_location: a.getAttribute('data-loc') || 'web', page: w.location.pathname }); }); });
+
+    d.querySelectorAll('a[href^="/contacto.html"], a[href^="/en-contact.html"]').forEach(function (a) {
+      a.addEventListener('click', function () { track('click_pedir_presupuesto', { link_location: a.getAttribute('data-loc') || (a.closest('.hdr') ? 'cabecera' : 'pagina'), page: w.location.pathname }); });
+    });
+    var startedForms = {};
+    d.querySelectorAll('form.form').forEach(function (fm) {
+      fm.addEventListener('focusin', function () { if (!startedForms[fm.id]) { startedForms[fm.id] = 1; track('form_start', { form_id: fm.id, page: w.location.pathname }); } });
+    });
 
     /* Año del pie */
     d.querySelectorAll('[data-year]').forEach(function (e) { e.textContent = String(new Date().getFullYear()); });
