@@ -7,11 +7,9 @@ var saveData=navigator.connection&&(navigator.connection.saveData||/2g/.test(nav
 /* Titular: palabras que suben en cascada, «escenario» en dorado. Texto intacto. */
 var h1=document.querySelector("h1");
 if(h1&&!reduced){
-  var words=h1.textContent.trim().split(/\s+/);
-  h1.innerHTML=words.map(function(w,i){
-    var gold=/escenario/i.test(w)?" prem-gold":"";
-    return '<span class="prem-w"><span class="'+gold.trim()+'" style="animation-delay:'+(0.25+i*0.11)+'s">'+w+"</span></span>";
-  }).join(" ");
+  /* Dos líneas fijas, sin partir por palabras: el estado final es texto normal */
+  h1.innerHTML='<span class="prem-line">Sonido, luz y <span class="prem-gold">escenario</span></span>'+
+               '<span class="prem-line">para tu evento</span>';
 }
 
 /* Vídeo de fondo del hero: entra suave sobre la foto, solo si no hay reduced-motion/ahorro */
