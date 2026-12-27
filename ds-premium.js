@@ -2,7 +2,7 @@
 (function(){
 "use strict";
 var reduced=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-var saveData=navigator.connection&&navigator.connection.saveData;
+var saveData=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||""));
 
 /* Titular: palabras que suben en cascada, «escenario» en dorado. Texto intacto. */
 var h1=document.querySelector("h1");
@@ -21,7 +21,7 @@ if(heroMedia&&!reduced&&!saveData){
   v.className="prem-hero-video";v.muted=true;v.loop=true;v.playsInline=true;v.preload="none";
   v.setAttribute("aria-hidden","true");v.setAttribute("muted","");
   var startVideo=function(){
-    v.src="/portfolio-video-candlelight.mp4";
+    v.poster=innerWidth<=760?"/hero-candlelight-poster-m.webp":"/hero-candlelight-poster.webp";v.src=innerWidth<=760?"/hero-candlelight-540.mp4":"/hero-candlelight-1080.mp4";
     v.addEventListener("canplay",function(){v.classList.add("prem-on");var p=v.play();if(p&&p.catch)p.catch(function(){});});
     v.load();
   };
