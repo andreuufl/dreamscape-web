@@ -1,0 +1,129 @@
+/* Dreamscape Premium v2 — «más caña»: hero cinematográfico, marquee, parallax,
+   números editoriales, precios protagonistas. Sin tocar contenido ni SEO. */
+:root{--gold:#e8c476;--gold2:#f6e3b4;--ink:#050607;--panel:#0b0d0f;--line:rgba(232,196,118,.22);--ease:cubic-bezier(.22,1,.36,1)}
+html{scroll-behavior:smooth}
+body{background:var(--ink);letter-spacing:.01em;overflow-x:hidden}
+::selection{background:var(--gold);color:#111}
+.wrap{max-width:1280px}
+/* Barra de progreso de scroll */
+#prem-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:200;background:linear-gradient(90deg,#c99b45,var(--gold2));box-shadow:0 0 14px rgba(232,196,118,.8);pointer-events:none}
+/* Resplandor que sigue al cursor (solo desktop con ratón) */
+#prem-glow{position:fixed;width:560px;height:560px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(232,196,118,.07),transparent 65%);transform:translate(-50%,-50%);opacity:0;transition:opacity .6s}
+@media(hover:none){#prem-glow{display:none}}
+/* Cabecera cristal que se compacta al bajar */
+.hdr{backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);background:linear-gradient(180deg,rgba(5,6,7,.72),rgba(5,6,7,.28));border-bottom:1px solid rgba(255,255,255,.08);transition:padding .45s var(--ease),background .45s}
+.hdr.prem-shrink{background:rgba(5,6,7,.88)}
+.nav a{letter-spacing:.16em;font-size:.78rem;transition:color .35s var(--ease)}
+.nav a:hover{color:var(--gold2)}
+.logo{letter-spacing:.34em}
+/* Tipografía editorial */
+h1,h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h1{font-size:clamp(3.6rem,10.5vw,9.5rem);font-weight:600}
+h2{font-size:clamp(2.4rem,5.6vw,4.8rem);font-weight:600}
+.eyebrow,.dsx-tag{letter-spacing:.34em;font-size:.72rem;color:var(--gold);text-transform:uppercase}
+.lead{font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.65;color:rgba(255,255,255,.86);max-width:62ch}
+/* ===== HERO cinematográfico a pantalla completa ===== */
+main>.band:first-child{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden}
+main>.band:first-child .band-media{position:absolute;inset:0}
+main>.band:first-child .band-media picture,main>.band:first-child .band-media img{width:100%;height:100%;object-fit:cover;display:block}
+main>.band:first-child .band-media img{animation:prem-kenburns 24s var(--ease) infinite alternate;filter:saturate(1.12) contrast(1.07)}
+@keyframes prem-kenburns{from{transform:scale(1.02)}to{transform:scale(1.14) translateY(-1.5%)}}
+.prem-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s var(--ease)}
+.prem-hero-video.prem-on{opacity:1}
+main>.band:first-child::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(5,6,7,.55),transparent 32%,transparent 55%,rgba(5,6,7,.92) 100%),linear-gradient(90deg,rgba(5,6,7,.72),transparent 62%)}
+main>.band:first-child .band-in{position:relative;z-index:2;width:100%;padding-block:clamp(90px,14vh,150px)}
+/* Titular gigante: palabras que suben con máscara + brillo dorado en «escenario» */
+h1 .prem-w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+h1 .prem-w>span{display:inline-block;color:#fff;-webkit-text-fill-color:#fff;animation:prem-rise 1.05s var(--ease) both}
+@keyframes prem-rise{from{transform:translateY(115%)}to{transform:none}}
+h1 .prem-w>span.prem-gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,#fff3d6 55%,var(--gold));background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:prem-rise 1.05s var(--ease) both,prem-shine 5.5s ease-in-out 1.4s infinite}
+@keyframes prem-shine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+[data-enter] .eyebrow,[data-enter] .lead,[data-enter] .band-meta,[data-enter] .dsx-hero-cta,[data-enter] .dsx-micro{opacity:0;transform:translateY(22px);animation:prem-fadeup 1s var(--ease) forwards}
+[data-enter] .eyebrow{animation-delay:.15s}[data-enter] .lead{animation-delay:.85s}
+[data-enter] .band-meta{animation-delay:1s}[data-enter] .dsx-hero-cta{animation-delay:1.15s}[data-enter] .dsx-micro{animation-delay:1.3s}
+@keyframes prem-fadeup{to{opacity:1;transform:none}}
+.scroll-cue i{animation:prem-cue 2.2s ease-in-out infinite}
+@keyframes prem-cue{0%,100%{transform:scaleY(.4);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+/* ===== Marquee de servicios ===== */
+.prem-marquee{overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(180deg,#0a0b0c,#050607);padding:18px 0;position:relative;z-index:2}
+.prem-marquee-track{display:flex;gap:0;width:max-content;animation:prem-marquee 30s linear infinite}
+.prem-marquee:hover .prem-marquee-track{animation-play-state:paused}
+.prem-marquee span{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:clamp(1.7rem,3.4vw,2.9rem);line-height:1;letter-spacing:.06em;color:transparent;-webkit-text-stroke:1px rgba(232,196,118,.75);padding-right:.65em;white-space:nowrap}
+.prem-marquee span b{color:var(--gold);-webkit-text-stroke:0;font-weight:600}
+@keyframes prem-marquee{to{transform:translateX(-50%)}}
+/* ===== Bandas de servicio: números editoriales gigantes + parallax ===== */
+.band,.panel{position:relative;overflow:hidden}
+#s2::before,#luz::before,#escena::before,#led::before{position:absolute;top:.02em;right:.04em;z-index:1;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:clamp(7rem,17vw,15rem);line-height:.85;color:transparent;-webkit-text-stroke:1.5px rgba(232,196,118,.34);pointer-events:none}
+#s2::before{content:"01"}#luz::before{content:"02"}#escena::before{content:"03"}#led::before{content:"04"}
+.band-media img,.panel-media img,.ds3-video img{filter:saturate(1.1) contrast(1.06);will-change:transform}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 70% at 20% 20%,transparent 40%,rgba(0,0,0,.55) 100%)}
+.band-in,.panel-in{position:relative;z-index:2}
+.checks li,.band-meta li{letter-spacing:.18em;font-size:.78rem;text-transform:uppercase}
+/* Transición entre secciones: filo dorado que crece */
+.sec,.dsx{position:relative}
+.sec::before,.dsx::before{content:"";position:absolute;top:0;left:50%;width:min(1280px,92%);height:1px;transform:translateX(-50%) scaleX(0);transform-origin:left;background:linear-gradient(90deg,transparent,rgba(232,196,118,.55),transparent);transition:transform 1.4s var(--ease)}
+.sec.prem-in::before,.dsx.prem-in::before{transform:translateX(-50%) scaleX(1)}
+/* Botones con barrido de luz */
+.btn,.ds3-btn,.dsx-cta,.dsx-hero-cta a{position:relative;overflow:hidden;border-radius:999px;transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .45s}
+.btn::after,.dsx-cta::after,.dsx-hero-cta a::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-22deg);transition:left .7s var(--ease);pointer-events:none}
+.btn:hover::after,.dsx-cta:hover::after,.dsx-hero-cta a:hover::after{left:130%}
+.btn:hover,.ds3-btn:hover{transform:translateY(-3px)}
+.btn:active,.dsx-cta:active{transform:translateY(0) scale(.98)}
+.btn--gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#c99b45);color:#161006;box-shadow:0 18px 44px -18px rgba(232,196,118,.65)}
+.btn--gold:hover{box-shadow:0 26px 54px -18px rgba(232,196,118,.8)}
+/* Secciones: aire y ritmo */
+.sec,.dsx{padding-block:clamp(52px,7vw,96px)}
+.panel{padding-block:clamp(48px,6.5vw,88px)}
+.sec-head{margin-bottom:clamp(28px,4vw,52px)}
+/* Tarjetas premium con zoom y barrido */
+.card,.dsx-card,.door{border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.015));transition:transform .55s var(--ease),border-color .55s,box-shadow .55s;overflow:hidden;position:relative}
+.card:hover,.dsx-card:hover,.door:hover{transform:translateY(-8px);border-color:rgba(232,196,118,.6);box-shadow:0 38px 70px -34px rgba(0,0,0,.92),0 0 0 1px rgba(232,196,118,.15)}
+.card img,.door img,.dsx-card img{transition:transform 1.2s var(--ease),filter 1.2s}
+.card:hover img,.door:hover img,.dsx-card:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.door .door-in{transition:transform .6s var(--ease)}
+.door:hover .door-in{transform:translateY(-6px)}
+.count{font-family:"Barlow Condensed",sans-serif;color:var(--gold);letter-spacing:.2em}
+/* ===== Precios como pieza central ===== */
+#precios{background:radial-gradient(70% 55% at 50% 0%,rgba(232,196,118,.13),transparent 70%)}
+#precios .dsx-card{padding:clamp(26px,3vw,40px);text-align:left}
+#precios .dsx-card:nth-child(2){border-color:rgba(232,196,118,.75);background:linear-gradient(165deg,rgba(232,196,118,.16),rgba(255,255,255,.02) 60%);box-shadow:0 44px 80px -40px rgba(232,196,118,.45)}
+@media(min-width:900px){#precios .dsx-card:nth-child(2){transform:translateY(-16px) scale(1.03)}#precios .dsx-card:nth-child(2):hover{transform:translateY(-24px) scale(1.03)}}
+#precios .dsx-card h3{letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;color:rgba(255,255,255,.85)}
+.dsx-price{font-family:"Barlow Condensed",sans-serif!important;font-size:clamp(2.6rem,4vw,3.7rem)!important;color:var(--gold2)!important;line-height:1;white-space:nowrap;text-shadow:0 12px 44px rgba(232,196,118,.35)}
+.dsx-price small{display:block;margin-top:.35em;font-size:.3em;letter-spacing:.12em;color:rgba(255,255,255,.75)}
+/* Carrusel horizontal móvil con pista */
+@media(max-width:760px){
+ .ds-rail{scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:8px}
+ .ds-rail::-webkit-scrollbar{display:none}
+ .ds-rail>*{scroll-snap-align:start}
+ h1{font-size:clamp(3.3rem,16.5vw,5rem)}
+ main>.band:first-child{min-height:94svh}
+ .sec,.dsx{padding-block:58px}
+ #s2::before,#luz::before,#escena::before,#led::before{font-size:6.2rem;-webkit-text-stroke-width:1px}
+ .prem-marquee{padding:13px 0}
+}
+/* Formulario / calculadora */
+input,select,textarea{border-radius:14px!important;border:1px solid rgba(255,255,255,.16)!important;background:rgba(255,255,255,.04)!important;transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)!important;box-shadow:0 0 0 4px rgba(232,196,118,.16);outline:none}
+details{border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 20px;background:rgba(255,255,255,.025);transition:border-color .4s}
+details[open]{border-color:rgba(232,196,118,.45)}
+summary{cursor:pointer;font-weight:600}
+/* WhatsApp fijo con pulso suave */
+.wa-fab,.ds-wa-card{box-shadow:0 22px 48px -18px rgba(37,211,102,.55);transition:transform .45s var(--ease)}
+.wa-fab:hover{transform:translateY(-3px) scale(1.02)}
+/* Reveal con desenfoque */
+.prem-reveal{opacity:0;transform:translateY(30px);filter:blur(6px);transition:opacity .95s var(--ease),transform .95s var(--ease),filter .95s var(--ease)}
+.prem-reveal.prem-in{opacity:1;transform:none;filter:none}
+/* Pie */
+.ftr{border-top:1px solid var(--line);background:linear-gradient(180deg,#070809,#030404)}
+.ftr a{transition:color .3s}.ftr a:hover{color:var(--gold2)}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .prem-reveal{opacity:1;transform:none;filter:none;transition:none}
+ main>.band:first-child .band-media img{animation:none}
+ h1 .prem-w>span{transform:none;animation:none}
+ h1 .prem-w>span.prem-gold{animation:none}
+ [data-enter] .eyebrow,[data-enter] .lead,[data-enter] .band-meta,[data-enter] .dsx-hero-cta,[data-enter] .dsx-micro{opacity:1;transform:none;animation:none}
+ .prem-marquee-track{animation:none}
+ .scroll-cue i{animation:none}
+}
