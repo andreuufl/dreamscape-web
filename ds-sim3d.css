@@ -15,6 +15,8 @@
 .sim3d-poster b{font-size:clamp(1.6rem,4vw,2.6rem);text-transform:uppercase;line-height:1.05;display:block}
 .sim3d-poster p{color:#cfc9ba;max-width:480px;margin:12px auto 20px;line-height:1.55}
 .sim3d-open,.sim3d-wa{appearance:none;border:0;border-radius:999px;padding:15px 26px;font-weight:800;font-size:1rem;cursor:pointer;background:linear-gradient(100deg,#b98c34,var(--gold2));color:#171106;box-shadow:0 12px 34px rgba(216,178,92,.35);text-decoration:none;display:inline-block}
+.sim3d a.sim3d-wa,.sim3d a.sim3d-wa:visited,.sim3d button.sim3d-open{background:linear-gradient(100deg,#c99a3d,#f2d894)!important;color:#0b0b10!important;-webkit-text-fill-color:#0b0b10!important;text-shadow:none!important;opacity:1!important}
+.sim3d a.sim3d-wa{font-size:1.06rem;line-height:1.25;padding:18px 22px;min-height:56px;box-sizing:border-box}
 .sim3d-open:hover,.sim3d-wa:hover{filter:brightness(1.07)}
 .sim3d-hud{position:absolute;left:14px;top:14px;display:flex;gap:8px;flex-wrap:wrap;z-index:3}
 .sim3d-hud button,.sim3d-view button{background:rgba(10,10,16,.72);color:#f5f1e8;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 13px;font-weight:700;cursor:pointer;backdrop-filter:blur(8px)}
