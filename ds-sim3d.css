@@ -1,0 +1,42 @@
+/* Dreamscape Simulador 3D — carga solo con la sección */
+.sim3d{--gold:#d8b25c;--gold2:#f2d894;--ink:#0b0b10;--panel:rgba(255,255,255,.055);--line:rgba(216,178,92,.35);color:#f5f1e8}
+.sim3d .wrap{max-width:1240px;margin:auto;padding:0 20px}
+.sim3d-head{max-width:760px}
+.sim3d-tag{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.72rem;font-weight:700}
+.sim3d h2{font-size:clamp(2.4rem,6vw,4.6rem);line-height:.95;margin:.25em 0;text-transform:uppercase}
+.sim3d h2 em{font-style:normal;color:var(--gold);background:linear-gradient(100deg,#a97f2f,var(--gold2),#a97f2f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sim3d-lead{color:#cfc9ba;font-size:1.06rem;line-height:1.6}
+.sim3d-shell{margin-top:26px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(900px 500px at 70% -10%,rgba(216,178,92,.16),transparent),#0d0d13;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.sim3d-stage{position:relative;aspect-ratio:16/9;min-height:340px;background:linear-gradient(180deg,#151522,#08080d)}
+.sim3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.sim3d-stage canvas:active{cursor:grabbing}
+.sim3d-vignette{position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse 92% 86% at 50% 44%,transparent 58%,rgba(0,0,0,.42) 100%),linear-gradient(180deg,rgba(0,0,0,.22),transparent 18%,transparent 82%,rgba(0,0,0,.3))}
+.sim3d-poster{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(600px 300px at 50% 35%,rgba(216,178,92,.22),transparent 65%),linear-gradient(180deg,#171726,#08080d)}
+.sim3d-poster b{font-size:clamp(1.6rem,4vw,2.6rem);text-transform:uppercase;line-height:1.05;display:block}
+.sim3d-poster p{color:#cfc9ba;max-width:480px;margin:12px auto 20px;line-height:1.55}
+.sim3d-open,.sim3d-wa{appearance:none;border:0;border-radius:999px;padding:15px 26px;font-weight:800;font-size:1rem;cursor:pointer;background:linear-gradient(100deg,#b98c34,var(--gold2));color:#171106;box-shadow:0 12px 34px rgba(216,178,92,.35);text-decoration:none;display:inline-block}
+.sim3d-open:hover,.sim3d-wa:hover{filter:brightness(1.07)}
+.sim3d-hud{position:absolute;left:14px;top:14px;display:flex;gap:8px;flex-wrap:wrap;z-index:3}
+.sim3d-hud button,.sim3d-view button{background:rgba(10,10,16,.72);color:#f5f1e8;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 13px;font-weight:700;cursor:pointer;backdrop-filter:blur(8px)}
+.sim3d-hud button[aria-pressed="true"],.sim3d-view button[aria-pressed="true"]{background:var(--gold);color:#171106;border-color:var(--gold)}
+.sim3d-view{position:absolute;right:14px;bottom:14px;display:flex;gap:8px;z-index:3}
+.sim3d-hint{position:absolute;left:14px;bottom:14px;z-index:3;background:rgba(10,10,16,.66);border:1px solid rgba(255,255,255,.16);padding:8px 12px;border-radius:999px;font-size:.82rem;color:#e9e2d2;backdrop-filter:blur(8px)}
+.sim3d-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:0}
+.sim3d-controls{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.sim3d-field label{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);font-weight:800;margin-bottom:8px}
+.sim3d-seg{display:flex;gap:7px;flex-wrap:wrap}
+.sim3d-seg button{flex:1 1 auto;background:var(--panel);color:#f5f1e8;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:11px 10px;font-weight:700;cursor:pointer;min-height:44px}
+.sim3d-seg button[aria-pressed="true"]{background:linear-gradient(100deg,rgba(216,178,92,.32),rgba(216,178,92,.14));border-color:var(--gold);color:#fff}
+.sim3d-field input[type=range]{width:100%;accent-color:var(--gold);height:36px}
+.sim3d-rangeval{color:#fff;font-weight:800}
+.sim3d-summary{border-left:1px solid rgba(255,255,255,.1);padding:20px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:12px}
+.sim3d-summary h3{margin:0;text-transform:uppercase;letter-spacing:.08em}
+.sim3d-summary ul{margin:0;padding-left:18px;color:#ddd6c6;line-height:1.65}
+.sim3d-price{border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(216,178,92,.08)}
+.sim3d-price b{font-size:1.55rem;color:var(--gold2);display:block;line-height:1.15}
+.sim3d-price span{color:#cfc9ba;font-size:.88rem;line-height:1.45;display:block;margin-top:5px}
+.sim3d-wa{text-align:center;margin-top:auto}
+.sim3d-note{color:#a99f8a;font-size:.84rem;line-height:1.5;margin:0}
+.sim3d-fallback{padding:18px;color:#f0d9a0}
+@media(max-width:860px){.sim3d-grid{grid-template-columns:1fr}.sim3d-summary{border-left:0;border-top:1px solid rgba(255,255,255,.1)}.sim3d-stage{aspect-ratio:4/5;min-height:430px}.sim3d-controls{grid-template-columns:1fr;padding:16px}.sim3d-hint{display:none}.sim3d-view{left:12px;right:auto;bottom:12px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.sim3d *{scroll-behavior:auto!important}}
