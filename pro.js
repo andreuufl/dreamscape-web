@@ -179,7 +179,7 @@
     f.forEach(function (fm) { fm.addEventListener('focusin', function () { if (!started[fm.id]) { started[fm.id] = 1; ev('form_start', { form_id: fm.id, page: location.pathname }); } }); });
   })();
 
-  var yr = d.querySelectorAll('[data-year]'); yr.forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  var yr = d.querySelectorAll('[data-year]'); yr.forEach(function (el) { el.textContent = Math.max(2027,new Date().getFullYear()); });
 })();
 
 /* ---------- Carruseles horizontales (móvil): barra de progreso ---------- */
