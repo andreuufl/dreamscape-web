@@ -125,7 +125,7 @@
     });
 
     /* Año del pie */
-    d.querySelectorAll('[data-year]').forEach(function (e) { e.textContent = String(new Date().getFullYear()); });
+    d.querySelectorAll('[data-year]').forEach(function (e) { e.textContent = String(Math.max(2027,new Date().getFullYear())); });
 
     /* Configuración del simulador que llega al formulario */
     try { var f = sessionStorage.getItem('ds-sim-msg'), m = d.getElementById('cf-com'); if (f && m) { m.value = f; sessionStorage.removeItem('ds-sim-msg'); m.dispatchEvent(new Event('input', { bubbles: true })); } } catch (e) {}
