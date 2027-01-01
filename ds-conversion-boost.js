@@ -8,10 +8,14 @@
   bar.className = 'ds-quickbar';
   bar.setAttribute('aria-label', 'Contacto rápido');
   bar.innerHTML =
-    '<a href="tel:+34613089894" data-ds-event="click_call">Llamar</a>' +
+    '<button class="ds-qb-chat" type="button">Preguntas</button>' +
     '<a class="ds-qb-wa" href="https://wa.me/34613089894?text=' + waText + '" target="_blank" rel="noopener" data-ds-event="click_whatsapp">WhatsApp</a>' +
     '<a class="ds-qb-form" href="#presupuesto" data-ds-event="click_presupuesto">Presupuesto</a>';
   document.body.appendChild(bar);
+  bar.querySelector('.ds-qb-chat').addEventListener('click', function () {
+    var fab = document.querySelector('.dso-fab');
+    if (fab) fab.click(); else location.href = '/preguntas-frecuentes.html';
+  });
   document.body.classList.add('ds-has-quickbar');
 
   bar.addEventListener('click', function (event) {
