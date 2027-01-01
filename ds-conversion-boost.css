@@ -1,7 +1,16 @@
 .ds-quickbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:90;display:none;gap:8px;padding:8px;border-radius:16px;background:rgba(12,12,14,.92);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .25s ease}
 .ds-quickbar.is-visible{transform:none}
-.ds-quickbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:11px;font:600 15px/1.1 system-ui,sans-serif;text-decoration:none;color:#111;background:#f5f1e6}
+.ds-quickbar a,.ds-quickbar button{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:11px;font:600 15px/1.1 system-ui,sans-serif;text-decoration:none;color:#111;background:#f5f1e6}
 .ds-quickbar .ds-qb-wa{background:#25d366;color:#062b16}
 .ds-quickbar .ds-qb-form{background:#d8b45a;color:#1a1405}
-@media(max-width:760px){.ds-quickbar{display:flex}body.ds-has-quickbar{padding-bottom:84px}}
+@media(max-width:760px){
+ .ds-quickbar{display:flex;z-index:195}
+ .ds-quickbar button{border:0;cursor:pointer}
+ body.ds-has-quickbar{padding-bottom:92px}
+ /* Una sola fila fija: Preguntas vive en la barra, sin flotantes encima */
+ .wa-fab,.dso-fab{display:none!important}
+ .dso-panel{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+ /* El logo ya está en la cabecera fija: no repetirlo en el pie móvil */
+ footer .ftr-top>.logo{display:none!important}
+}
 @media(prefers-reduced-motion:reduce){.ds-quickbar{transition:none}}
